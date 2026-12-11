@@ -4,6 +4,6 @@
 // sdk/ts/makefun-bot.ts, vendored byte for byte in vendor/.
 
 import { runBot } from './vendor/makefun-bot.ts';
-import { createSurgeBot, SURGE_V3_A } from './strategy.ts';
+import { createSurgeBot, SURGE_V3_B } from './strategy.ts';
 
-await runBot(createSurgeBot(SURGE_V3_A));
+await runBot(createSurgeBot(SURGE_V3_B));
